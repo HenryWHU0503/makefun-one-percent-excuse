@@ -1,2 +1,1 @@
-# makefun-one-percent-excuse
-make.fun entry for The One Percent Excuse
+This is a make.fun entry, main.py will be added by Muse.
